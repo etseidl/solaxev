@@ -30,6 +30,7 @@ class EVHBI7(Inverter):
     @classmethod
     def _decode_run_mode(cls, run_mode):
         return {
+            0: "Error",
             1: "Self Use",
             2: "TOU",
             3: "Backup Mode",
